@@ -22,3 +22,7 @@ MacからREADME.mdを編集しました！
 
 プレイヤーの移動機能を開発しています。
 プレイヤーの移動速度は、ゲームバランスを確認して決定する。
+
+## GitHub Desktop Practice
+
+GitHub DesktopでBranch作成、Commit、Pushを練習しています。
