@@ -26,3 +26,9 @@ MacからREADME.mdを編集しました！
 ## GitHub Desktop Practice
 
 GitHub DesktopでBranch作成、Commit、Pushを練習しています。
+
+### プレイヤー移動の詳細
+
+- WASDキーで移動する
+- Shiftキーでダッシュする
+- Spaceキーでジャンプする
