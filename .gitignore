@@ -1,0 +1,11 @@
+# Unityの自動生成フォルダ
+Library/
+Temp/
+Obj/
+
+# ログ・一時ファイル
+*.log
+*.tmp
+
+# Macのシステムファイル
+.DS_Store
