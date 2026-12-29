@@ -41,4 +41,4 @@ GitHub DesktopでBranch作成、Commit、Pushを練習しています。
 
 ## ゲームルール
 
-- 敵に触れるとHPが1減る
+- 敵に触れるとHPが2減る
